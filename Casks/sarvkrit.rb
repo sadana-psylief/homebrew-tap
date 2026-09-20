@@ -1,6 +1,6 @@
 cask "sarvkrit" do
-  version "1.1.1"
-  sha256 "5e23130b0d3dc26551b3988d08e604032af57caf1523c7193f71f5497eeb4fd5"
+  version "1.2.0"
+  sha256 "78d3970d902ac2a873c1afd91cd751efe36c320767152b5617b595a02d297a6c"
 
   # Pinned to the tag, not releases/latest/download/. `latest` moves the moment the next release
   # is cut, and a moving URL behind a fixed sha256 is a checksum mismatch waiting to happen.
